@@ -19,6 +19,7 @@ function Login() {
         // Guardar token y usuario
         localStorage.setItem('token', res.data.token);
         localStorage.setItem('username', res.data.username);
+        localStorage.setItem('rol', res.data.rol);
         // Redirigir al dashboard
         navigate('/dashboard');
     } catch (err) {
@@ -38,8 +39,8 @@ function Login() {
   }
 
   return (
-    <div className="app-container" style={{ display: 'flex', justifyContent: 'center', alignItems: 'center', minHeight: '80vh' }}>
-      <div className="glass-panel fade-in" style={{ width: '100%', maxWidth: '400px', padding: '3rem' }}>
+    <div className="app-container">
+      <div className="glass-panel fade-in" style={{ width: '100%', maxWidth: '400px' }}>
         <h2 style={{ textAlign: 'center', marginBottom: '2rem', color: 'var(--primary-color)' }}>Inicia Sesión</h2>
         
         {error && <div style={{ backgroundColor: 'rgba(239, 68, 68, 0.2)', color: '#fca5a5', padding: '1rem', borderRadius: '8px', marginBottom: '1.5rem', textAlign: 'center' }}>{error}</div>}

@@ -1,9 +1,4 @@
--- Instrucciones para montar la base de datos en XAMPP:
--- 1. Abre XAMPP Control Panel y asegúrate de que Apache y MySQL estén en "Start" (estén en verde).
--- 2. Haz clic en el botón "Admin" al lado de MySQL, esto abrirá phpMyAdmin en tu navegador.
--- 3. Ve a la pestaña "SQL" en phpMyAdmin.
--- 4. Copia todo este código y pégalo en el cuadro de texto.
--- 5. Haz clic en "Continuar" abajo a la derecha.
+
 
 -- Crear la base de datos
 CREATE DATABASE IF NOT EXISTS certificados_db;
